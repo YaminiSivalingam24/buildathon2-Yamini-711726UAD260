@@ -7,12 +7,6 @@
 **You'll learn:** how to run a Streamlit app, inputs, a button, `if / elif`, layout with columns, and the big idea: **the script reruns on every click**.
 
 ---
-
-## Step 1: Hello, Streamlit
-
-Create the folder `session1` and the file `session1/bmi.py`:
-
-```python
 import streamlit as st
 
 st.title("💪 BMI Calculator")
@@ -203,3 +197,4 @@ git push
 ```
 
 **Practice ⭐ (optional, bonus points):** exercises S1–S3 in [03-PRACTICE.md](../03-PRACTICE.md), after this session if you have time, or after the Buildathon. They go in `practice/`, not in your session folder.
+
